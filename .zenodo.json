@@ -1,0 +1,23 @@
+{
+  "title": "An Explicit Mixed Covering Code Showing K(2, 12, 3) <= 116",
+  "upload_type": "dataset",
+  "description": "An explicit, exhaustively verified mixed ternary/binary covering code of cardinality M = 116 and covering radius R = 3 in F_3^2 x F_2^12 (ambient size 36,864, Hamming ball volume 667), establishing K(2, 12, 3) <= 116. This improves the best published and indexed upper bound located through December 2026 (K(2, 12, 3) <= 117 in Gerzson Keri's mixed covering code table, attributed to H. O. Hamalainen). Includes the serialized 116-word witness, two independent zero-shared-code exhaustive verifiers (C++20 mixed-radix odometer and pure-Python multi-source Hamming-graph BFS), a technical note with non-triviality recursive-inequality checks and structural analysis, a 175-row search ledger reconciled against December 2026 tables, a diagnostic figure, and SHA-256 checksums.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "keywords": [
+    "covering codes",
+    "mixed covering codes",
+    "coding theory",
+    "combinatorics",
+    "Hamming space",
+    "K(2,12,3)",
+    "explicit witness",
+    "exhaustive verification"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}
